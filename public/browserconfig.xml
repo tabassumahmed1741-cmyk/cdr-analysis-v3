@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+  <msapplication>
+    <tile>
+      <square70x70logo src="/icon-192.jpg"/>
+      <square150x150logo src="/icon-192.jpg"/>
+      <square310x310logo src="/icon-512.jpg"/>
+      <wide310x150logo src="/og-image.jpg"/>
+      <TileColor>#1e3a5f</TileColor>
+    </tile>
+    <notification>
+      <polling-uri src="/api/notifications/poll1"/>
+      <polling-uri2 src="/api/notifications/poll2"/>
+      <polling-uri3 src="/api/notifications/poll3"/>
+      <polling-uri4 src="/api/notifications/poll4"/>
+      <polling-uri5 src="/api/notifications/poll5"/>
+      <frequency>30</frequency>
+      <cycle>1</cycle>
+    </notification>
+  </msapplication>
+</browserconfig>
